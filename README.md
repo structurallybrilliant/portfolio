@@ -5,7 +5,7 @@ Welcome to my Portfolio page, where you can see some of my work samples and docu
 <br>
 <br>
 <br>
-Staff/Principal level Systems Engineer with nearly 20 years of cumulative professional IT industry experience in storage, backup,
+Staff/Principal level Systems Engineer with 20 years of cumulative professional IT industry experience in storage, backup,
 systems configurations, installations, network support/troubleshooting, training, and documentation.
 
 Various clientele of all sizes and environments: higher education, financial institutions, property management
@@ -20,6 +20,9 @@ DCIM [iTRACs]) implementation, administration, disaster recovery, and SAN techno
 <br>
 <br>
 
+<a href="nkt-cv-value-prop.pdf" target="_blank"> The resume you probably didn't see, if introduced through a staffing firm </a>
+
+<a href="nkt-cover-letter.pdf" target="_blank"> The cover letter you probably didn't see, if introduced through a staffing firm </a>
 
 <a href="nkt-sample-scanned-certifications.pdf" target="_blank"> You can see my certifications here (not all inclusive) </a>
 

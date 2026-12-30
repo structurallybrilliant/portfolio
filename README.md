@@ -19,7 +19,6 @@ DCIM [iTRACs]) implementation, administration, disaster recovery, and SAN techno
 <br>
 <br>
 <br>
-
 <a href="nkt-cv-brief.pdf" target="_blank"> The brief version of the resume you might have seen </a>
 
 <a href="nkt-cv-value-prop.pdf" target="_blank"> The resume you probably didn't see, if introduced through a staffing firm </a>
